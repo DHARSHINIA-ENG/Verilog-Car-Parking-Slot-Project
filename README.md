@@ -182,6 +182,10 @@ endmodule
 
 <img width="1920" height="1080" alt="Screenshot 2025-11-14 112409" src="https://github.com/user-attachments/assets/c79282bc-d95e-4b69-a08b-2d0d303b3de3" />
 
+## FPGA Implementation
+
+![WhatsApp Image 2025-11-19 at 14 08 59_52a64836](https://github.com/user-attachments/assets/d5ddbedb-6a4e-4505-af56-def076dcd7f7)
+
 
 ---
 ## Result
